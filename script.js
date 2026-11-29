@@ -22,7 +22,7 @@ const script = [
   { type: 'prompt', text: 'whoami' },
   { type: 'out',    text: 'Raghav Kushwaha' },
   { type: 'prompt', text: 'cat role.txt' },
-  { type: 'out',    text: 'Cybersecurity enthusiast · BCA student · aspiring security Incident Response' }
+  { type: 'out',    text: 'Cybersecurity enthusiast · BCA student · aspiring security digital forensics, network security, incident response and secure systems.' }
 ];
 
 function renderStatic() {

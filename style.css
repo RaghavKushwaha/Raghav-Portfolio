@@ -385,11 +385,11 @@ h1,h2,h3{ margin: 0; font-family: var(--mono); }
   position: relative;
   padding-left: 32px;
   padding-bottom: 40px;
-  border-left: 1px solid var(--line);
+  border-left: 1.5px solid var(--line);
 }
 .timeline__item:last-child{ padding-bottom: 0; border-left-color: transparent; }
 .timeline__marker{
-  position: absolute; left: -5px; top: 4px;
+  position: absolute; left: -5px; top: 0px;
   width: 9px; height: 9px; border-radius: 50%;
   background: var(--ink); border: 2px solid var(--green);
 }
